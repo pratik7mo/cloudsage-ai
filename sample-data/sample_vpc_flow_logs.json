@@ -1,0 +1,53 @@
+{
+  "account_id": "111122223333",
+  "region": "ap-south-1",
+  "vpc_id": "vpc-0a1b2c3d4e5f00001",
+  "log_group_name": "/aws/vpc/cloudsage-prod-flowlogs",
+  "records": [
+    {
+      "interface_id": "eni-0a1b2c3d4e5f00701",
+      "subnet_id": "subnet-0a1b2c3d4e5f00102",
+      "src_addr": "10.0.11.24",
+      "dst_addr": "10.0.21.45",
+      "src_port": 49152,
+      "dst_port": 5432,
+      "protocol": "6",
+      "packets": 6,
+      "bytes": 360,
+      "start_time": "2026-12-15T05:45:00Z",
+      "end_time": "2026-12-15T05:46:00Z",
+      "action": "ACCEPT",
+      "log_status": "OK"
+    },
+    {
+      "interface_id": "eni-0a1b2c3d4e5f00702",
+      "subnet_id": "subnet-0a1b2c3d4e5f00103",
+      "src_addr": "10.0.11.24",
+      "dst_addr": "10.0.21.45",
+      "src_port": 49152,
+      "dst_port": 5432,
+      "protocol": "6",
+      "packets": 6,
+      "bytes": 360,
+      "start_time": "2026-12-15T05:45:00Z",
+      "end_time": "2026-12-15T05:46:00Z",
+      "action": "REJECT",
+      "log_status": "OK"
+    },
+    {
+      "interface_id": "eni-0a1b2c3d4e5f00701",
+      "subnet_id": "subnet-0a1b2c3d4e5f00102",
+      "src_addr": "10.0.1.15",
+      "dst_addr": "10.0.11.24",
+      "src_port": 52310,
+      "dst_port": 8080,
+      "protocol": "6",
+      "packets": 24,
+      "bytes": 4820,
+      "start_time": "2026-12-15T05:45:00Z",
+      "end_time": "2026-12-15T05:46:00Z",
+      "action": "ACCEPT",
+      "log_status": "OK"
+    }
+  ]
+}

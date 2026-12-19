@@ -1,0 +1,19 @@
+{
+  "account_id": "111122223333",
+  "region": "ap-south-1",
+  "vpc_id": "vpc-0a1b2c3d4e5f00001",
+  "description": "Offline DNS resolution evidence for the sample RDS endpoint. Separate from VPC enable_dns_support / enable_dns_hostnames flags.",
+  "lookups": [
+    {
+      "query_name": "cloudsage-prod-db.c1example23.ap-south-1.rds.amazonaws.com",
+      "query_type": "A",
+      "status": "SUCCESS",
+      "resolved_ips": ["10.0.21.45"],
+      "expected_ip": "10.0.21.45",
+      "resolver": "vpc-dns",
+      "source": "sample",
+      "queried_at": "2026-12-15T05:50:00Z",
+      "notes": "Simulated successful private resolution of the sample RDS endpoint to its private IP."
+    }
+  ]
+}

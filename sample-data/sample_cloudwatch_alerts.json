@@ -1,0 +1,49 @@
+{
+  "account_id": "111122223333",
+  "region": "ap-south-1",
+  "alerts": [
+    {
+      "alarm_name": "AppToRDS-ConnectionTimeout-cloudsage-app-server-1",
+      "resource_id": "i-0a1b2c3d4e5f00501",
+      "target_resource_id": "cloudsage-prod-db",
+      "service": "EC2",
+      "metric_name": "DBConnectionFailures",
+      "severity": "CRITICAL",
+      "state": "ALARM",
+      "threshold": 1.0,
+      "current_value": 18.0,
+      "title": "Application unable to connect to RDS PostgreSQL on port 5432",
+      "description": "EC2 instance i-0a1b2c3d4e5f00501 (10.0.11.24) timed out connecting to cloudsage-prod-db (10.0.21.45:5432).",
+      "status": "OPEN",
+      "detected_at": "2026-12-15T05:46:00Z"
+    },
+    {
+      "alarm_name": "HighCPU-cloudsage-app-server-1",
+      "resource_id": "i-0a1b2c3d4e5f00501",
+      "service": "EC2",
+      "metric_name": "CPUUtilization",
+      "severity": "HIGH",
+      "state": "ALARM",
+      "threshold": 85.0,
+      "current_value": 92.4,
+      "title": "High CPU Utilization (>92% for 15 minutes)",
+      "description": "CloudWatch alarm HighCPU-cloudsage-app-server-1 transitioned from OK to ALARM.",
+      "status": "OPEN",
+      "detected_at": "2026-12-15T05:47:00Z"
+    },
+    {
+      "alarm_name": "ElevatedDBConnections-cloudsage-prod-db",
+      "resource_id": "cloudsage-prod-db",
+      "service": "RDS",
+      "metric_name": "DatabaseConnections",
+      "severity": "MEDIUM",
+      "state": "ALARM",
+      "threshold": 80.0,
+      "current_value": 85.0,
+      "title": "Elevated Database Connection Count",
+      "description": "DatabaseConnections reached 85% of max_connections on cloudsage-prod-db.",
+      "status": "OPEN",
+      "detected_at": "2026-12-15T05:48:00Z"
+    }
+  ]
+}

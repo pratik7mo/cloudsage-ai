@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: cloudsage-backend
+  # Uncomment when connecting to PostgreSQL
+  # datasource:
+  #   url: jdbc:postgresql://localhost:5432/cloudsage
+  #   username: postgres
+  #   password: ${DB_PASSWORD:postgres}
+  # jpa:
+  #   hibernate:
+  #     ddl-auto: validate

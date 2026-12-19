@@ -1,0 +1,17 @@
+{
+  "description": "Fixture: DNS query for the RDS endpoint fails (NXDOMAIN / SERVFAIL style).",
+  "lookups": [
+    {
+      "query_name": "cloudsage-prod-db.c1example23.ap-south-1.rds.amazonaws.com",
+      "query_type": "A",
+      "status": "FAIL",
+      "resolved_ips": [],
+      "expected_ip": "10.0.21.45",
+      "error": "NXDOMAIN",
+      "resolver": "vpc-dns",
+      "source": "fixture",
+      "queried_at": "2026-12-15T05:50:00Z",
+      "notes": "Resolution failed; no address returned."
+    }
+  ]
+}

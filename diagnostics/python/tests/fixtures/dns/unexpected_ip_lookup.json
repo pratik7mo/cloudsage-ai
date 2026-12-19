@@ -1,0 +1,16 @@
+{
+  "description": "Fixture: RDS endpoint resolves, but not to the inventory private_ip.",
+  "lookups": [
+    {
+      "query_name": "cloudsage-prod-db.c1example23.ap-south-1.rds.amazonaws.com",
+      "query_type": "A",
+      "status": "SUCCESS",
+      "resolved_ips": ["10.0.99.10"],
+      "expected_ip": "10.0.21.45",
+      "resolver": "vpc-dns",
+      "source": "fixture",
+      "queried_at": "2026-12-15T05:50:00Z",
+      "notes": "Resolved IP does not match rds.private_ip 10.0.21.45."
+    }
+  ]
+}
