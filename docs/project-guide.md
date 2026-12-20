@@ -19,7 +19,7 @@ Although both live in the repository, they serve completely different purposes:
    - Reads `sample-data/sample_cloudwatch_alerts.json` (or live alerts from PostgreSQL) and generates root-cause findings using a local LLM or AWS Bedrock.
 3. **Database (`database/schema.sql`)**
    - Stores collected inventory in `aws_resources`, alerts in `cloud_alerts`, and AI findings in `diagnostic_reports`.
-4. **Backend (`backend/spring-boot/`)**
-   - Exposes REST endpoints (such as `GET /api/health`) to serve resource, alert, and diagnostic data.
+4. **Backend (`backend/fastapi/`)**
+   - Python FastAPI exposes REST endpoints (such as `GET /api/health` and `GET /api/diagnostics/runs/latest`) to serve resource, alert, and diagnostic data.
 5. **Frontend (`frontend/react-dashboard/`)**
    - React + Vite dashboard that visualizes cloud health, alerts, and diagnostic results.

@@ -44,8 +44,11 @@ def load_database_config(*, url: str | None = None) -> DatabaseConfig:
     Expected format:
       postgresql://USER:PASSWORD@HOST:PORT/DATABASE
     """
-    _load_dotenv_if_present()
-    raw = (url or os.getenv("DATABASE_URL") or "").strip()
+    if url is None:
+        _load_dotenv_if_present()
+        raw = (os.getenv("DATABASE_URL") or "").strip()
+    else:
+        raw = url.strip()
     if not raw:
         raise ValueError(
             "DATABASE_URL is not set. Example: "

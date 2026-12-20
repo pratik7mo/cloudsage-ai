@@ -12,13 +12,6 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Java / Maven
-target/
-*.jar
-*.war
-*.class
-.mvn/wrapper/maven-wrapper.jar
-
 # Node / React
 node_modules/
 dist/

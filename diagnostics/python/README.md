@@ -88,6 +88,16 @@ python check_db.py
 
 Expected: `"ok": true` and all five `diagnostic_*` / `finding_*` tables listed.
 
+### Persist a diagnostic run to PostgreSQL
+
+```powershell
+cd d:\AWSCloudAI\cloudsage-ai\diagnostics\python
+python run_and_save.py
+python run_and_save.py --json
+```
+
+`run_and_save.py` collects the sample snapshot, runs `analyzer.analyze_snapshot()`, saves the run and findings in one transaction via `src/db/repository.py`, and prints the new `run_id`.
+
 ## Tests
 
 ```bash

@@ -7,7 +7,7 @@ An AWS Cloud Engineering & Cloud Support AIOps portfolio project built with nati
 | Component | Technology | How It Runs |
 | --- | --- | --- |
 | Infrastructure | AWS + Terraform | Terraform CLI |
-| Backend | Java + Spring Boot | Java / Maven |
+| Backend | Python + FastAPI | Uvicorn / Python |
 | Frontend | React | Node.js + npm |
 | Database | PostgreSQL | Local PostgreSQL / AWS RDS |
 | Automation | Python + Boto3 | Python virtual environment |
@@ -25,7 +25,7 @@ cloudsage-ai/
 ├── diagnostics/
 │   └── python/             # Rule-based + LLM/Bedrock root-cause diagnostics
 ├── backend/
-│   └── spring-boot/        # REST API & orchestration service
+│   └── fastapi/            # Python FastAPI REST API & orchestration service
 ├── frontend/
 │   └── react-dashboard/    # React monitoring and diagnostics dashboard
 ├── database/               # PostgreSQL schemas and migrations

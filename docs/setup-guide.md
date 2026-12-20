@@ -6,8 +6,7 @@ Each component runs directly using native OS installations.
 
 - **Terraform CLI** (for `infrastructure/terraform`)
 - **PostgreSQL** (local service or AWS RDS)
-- **Python 3.11+** with `venv` (for `collectors/aws-python` and `diagnostics/python`)
-- **Java 17+ & Maven** (for `backend/spring-boot`)
+- **Python 3.11+** with `venv` (for `collectors/aws-python`, `diagnostics/python`, and `backend/fastapi`)
 - **Node.js 18+ & npm** (for `frontend/react-dashboard`)
 
 ## Component Quick Start
@@ -36,10 +35,11 @@ pip install -r requirements.txt
 python -m src.analyzer
 ```
 
-### 4. Backend (`backend/spring-boot/`)
+### 4. Backend (`backend/fastapi/`)
 ```bash
-cd backend/spring-boot
-mvn spring-boot:run
+cd backend/fastapi
+python -m pip install -r requirements.txt
+python -m uvicorn app.main:app --reload --port 8080
 ```
 
 ### 5. Frontend (`frontend/react-dashboard/`)

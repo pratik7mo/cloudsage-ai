@@ -8,7 +8,7 @@ export default function App() {
       <section className="card">
         <h2>Project Status</h2>
         <p>
-          Frontend scaffold is ready. Connect it to the Spring Boot API at{" "}
+          Frontend scaffold is ready. Connect it to the FastAPI backend at{" "}
           <code>http://localhost:8080/api/health</code>.
         </p>
       </section>
